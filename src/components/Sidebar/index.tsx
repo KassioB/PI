@@ -1,51 +1,48 @@
-import { TiThMenuOutline } from "react-icons/ti";
-import { VscGraph } from "react-icons/vsc";
-import { LuGrid2X2Check } from "react-icons/lu";
-import { FaHouseChimneyUser,FaList } from "react-icons/fa6";
-import { BiLogOut } from "react-icons/bi";
+import { MdOutlineViewKanban, MdOutlineDashboard } from "react-icons/md";
+import {  } from "react-icons/md";
+import { IoMdAddCircleOutline } from "react-icons/io";
+import { Link } from "react-router-dom";
 
 const Sidebar = () => {
   const navLinks = [
-    { title: "Home",
-      icon: <FaHouseChimneyUser />,
-      active: false,
-    },
-    { title: "Chamados",
-      icon: <FaList />,
-      active: false,
-    },
-    { title: "Resolvidos",
-      icon: <LuGrid2X2Check />,
-      active: false,
-    },
-    { title: "Desempenho",
-      icon: <VscGraph />,
-      active: false,
-    },
-    
-  ]
+    { title: "Novo\nChamado", icon: <IoMdAddCircleOutline/>, to: "/resolvidos" },
+    { title: "Dashboard", icon: <MdOutlineDashboard />, to: "/desempenho" },
+    { title: "Kanban", icon: <MdOutlineViewKanban />, to: "/chamados" },
+  ];
 
   return (
-    <div className="fixed left-0 top-0 md:w-[230px] w-[60px] overflow-hidden h-full flex flex-col">
-      <div className="w-full flex items-center md:justify-start justify-center md:pl-5 h-[70px] bg-white">
-        <TiThMenuOutline />
-      </div>
-      <div className="w-full h-[calc(100vh-70px)] border-r flex flex-col md:items-start items-center gap-2 border-slate-300 bg-white py-5 px-3 relative">
-        {
-          navLinks.map((link) => {
-            return (<div key={link.title} className={`flex items-center gap-2 w-full rounded-lg hover:bg-blue-200 px-2 py-3 cursor-ponter ${link.active? "bg-orange-300" :'bg-transparent'}`}>
-              {link.icon}
-              <span className="font-medium text-[15px] md:block hidden">{link.title}</span>
-            </div>)
-          })
-        }
-        <div className="flex absolute bottom-4 items-center md:justify-start justify-center gap-2 md:w-[90%] w-[70%] rounded-lg hover:bg-sky-400 hover:text-white transition-colors duration-200 px-2 py-3 cursor-pointer bg-gray-200 ">
-                          <BiLogOut />
-                          <span className="font-medium text-[15px] md:block hidden">Sair</span>
+    <div className="fixed left-0 top-0 w-[60px]  h-full flex flex-col bg-[#1e3988] border-r border-slate-300 md:w-[80px]">
+      
+      {/* Logo */}
+      <div className="h-[70px] flex items-center justify-center border-b p-3">
+        <div className="flex bg-[#2563eb] w-full h-full rounded-lg items-center justify-center">
+            <span className="text-sm font-semibold text-[20px] text-[#fff]">JK</span>
         </div>
+        
+      </div>
+
+      {/* Menu */}
+      <div className="flex flex-col items-center gap-4 py-5">
+        {navLinks.map((link) => (
+          <Link to={link.to} key={link.title} className="w-full flex justify-center">
+            
+            <div className="flex flex-col items-center justify-center gap-1 w-full py-3 hover:bg-[#1e40af] cursor-pointer transition-all duration-200 rounded-lg m-1 text-[#b3bcD5] hover:text-white">
+              
+              <span className="text-xl">
+                {link.icon}
+              </span>
+
+              <span className="text-[11px] font-medium text-center leading-tight  whitespace-pre-line">
+                {link.title}
+              </span>
+
+            </div>
+
+          </Link>
+        ))}
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default Sidebar
+export default Sidebar;

@@ -1,6 +1,7 @@
 import type { RouteObject } from "react-router";
 import Layout from "../layout";
 import Boards from "../pages/boards";
+import Home from "../pages/Home";
 
 const routes: RouteObject[] = [
     {
@@ -10,8 +11,12 @@ const routes: RouteObject[] = [
             {
                 children: [
                 {
-                    path:"",
+                    path:"/chamados",
                     element: <Boards/>,
+                },
+                {
+                    path:"/home",
+                    element: <Home/>,
                 }
             ]
             }]

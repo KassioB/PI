@@ -2,61 +2,184 @@ import { v4 as uuidv4 } from "uuid";
 // import taskImage from "../assets/images/task.jpg";
 // import taskImage2 from "../assets/images/task2.jpg";
 // import taskImage3 from "../assets/images/task3.jpg";
-import { Columns } from "../types";
+import { Columns } from "../pages/boards/types";
 import { getRandomColors } from "../helpers/getRandomColors";
 
 export const Board: Columns = {
 	backlog: {
-		name: "Backlog",
+		name: "Para Fazer (Backlog)",
 		items: [
 			{
+
 				id: uuidv4(),
-				title: "Admin Panel Front-end",
-				description: "Lorem ipsum dolor sit amet ..",
-				priority: "medium",
-				deadline: 50,
-				// image: taskImage2,
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo zxczxchjgrfjytghkd oh",
+				descricao: "testando desc",
+				prioridade: "Alta",
+				// imagem?: string;
 				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
 				tags: [
 					{ title: "Test", ...getRandomColors() },
 					{ title: "Front", ...getRandomColors() },
 				],
 			},
 			{
+
 				id: uuidv4(),
-				title: "Admin Panel Back-end",
-				description: "Lorem ipsum dolor sit amet ..",
-				priority: "low",
-				deadline: 50,
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Alta",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
 				tags: [
 					{ title: "Test", ...getRandomColors() },
 					{ title: "Front", ...getRandomColors() },
 				],
 			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+
 		],
 	},
 	pending: {
-		name: "Pending",
+		name: "Em Andamento",
 		items: [
 			{
+
 				id: uuidv4(),
-				title: "Admin Panel Back-end",
-				description: "Lorem ipsum dolor sit amet ..",
-				priority: "high",
-				deadline: 50,
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
 				tags: [
 					{ title: "Test", ...getRandomColors() },
 					{ title: "Front", ...getRandomColors() },
 				],
 			},
 			{
+
 				id: uuidv4(),
-				title: "Admin Panel Front-end",
-				description: "Lorem ipsum dolor sit amet ..",
-				priority: "low",
-				deadline: 50,
-				// image: taskImage,
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
 				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
 				tags: [
 					{ title: "Test", ...getRandomColors() },
 					{ title: "Front", ...getRandomColors() },
@@ -65,43 +188,88 @@ export const Board: Columns = {
 		],
 	},
 	todo: {
-		name: "To Do",
+		name: "Aguardando Cliente",
 		items: [
 			{
+
 				id: uuidv4(),
-				title: "Admin Panel Front-end",
-				description: "Lorem ipsum dolor sit amet ..",
-				priority: "medium",
-				deadline: 50,
-				// image: taskImage3,
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Baixa",
+				// imagem?: string;
 				alt: "task image",
-				tags: [
-					{ title: "Test", ...getRandomColors() },
-					{ title: "Front", ...getRandomColors() },
-				],
-			},
-		],
-	},
-	doing: {
-		name: "Doing",
-		items: [
-			{
-				id: uuidv4(),
-				title: "Admin Panel Front-end",
-				description: "Lorem ipsum dolor sit amet ..",
-				priority: "low",
-				deadline: 50,
+				responsavel: ["pedro", "Thiago", "joão"],
 				tags: [
 					{ title: "Test", ...getRandomColors() },
 					{ title: "Front", ...getRandomColors() },
 				],
 			},
 			{
+
 				id: uuidv4(),
-				title: "Admin Panel Back-end",
-				description: "Lorem ipsum dolor sit amet ..",
-				priority: "medium",
-				deadline: 50,
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Baixa",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Baixa",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
 				tags: [
 					{ title: "Test", ...getRandomColors() },
 					{ title: "Front", ...getRandomColors() },
@@ -110,16 +278,88 @@ export const Board: Columns = {
 		],
 	},
 	done: {
-		name: "Done",
+		name: "Concluído",
 		items: [
 			{
+
 				id: uuidv4(),
-				title: "Admin Panel Front-end",
-				description: "Lorem ipsum dolor sit amet ..",
-				priority: "high",
-				deadline: 50,
-				// image: taskImage,
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
 				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
+				tags: [
+					{ title: "Test", ...getRandomColors() },
+					{ title: "Front", ...getRandomColors() },
+				],
+			},
+			{
+
+				id: uuidv4(),
+				protocolo: "1234565",
+				solicitante: "biruleibe",
+				departamento: "chupingole",
+				titulo: "titulo aqui oh",
+				descricao: "testando desc",
+				prioridade: "Media",
+				// imagem?: string;
+				alt: "task image",
+				responsavel: ["pedro", "Thiago", "joão"],
 				tags: [
 					{ title: "Test", ...getRandomColors() },
 					{ title: "Front", ...getRandomColors() },
